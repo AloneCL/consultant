@@ -1,3 +1,4 @@
+#langchain4j模型对话配置
 langchain4j:
   open-ai:
     streaming-chat-model:

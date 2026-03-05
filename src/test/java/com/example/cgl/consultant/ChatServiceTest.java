@@ -15,7 +15,7 @@ public class ChatServiceTest {
     @Test
     public void testSyncChat() {
         ChatRequest request = new ChatRequest();
-        request.setMessage("请介绍一下Spring框架");
+        request.setMessage("你好，精简回答");
         request.setModel("qwen-plus");
 
         var response = chatService.chat(request);
